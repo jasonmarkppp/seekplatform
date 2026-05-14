@@ -1,0 +1,60 @@
+// 全局样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+// 自定义主题变量
+:root {
+  --primary-color: #409eff;
+  --success-color: #67c23a;
+  --warning-color: #e6a23c;
+  --danger-color: #f56c6c;
+  --info-color: #909399;
+  --bg-color: #f0f2f5;
+  --sidebar-bg: #304156;
+  --sidebar-active: #1890ff;
+}
+
+// 表格样式优化
+.el-table {
+  .el-table__header th {
+    background-color: #f5f7fa;
+    color: #606266;
+    font-weight: 600;
+  }
+}
+
+// 分页样式
+.pagination-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+// 搜索栏样式
+.search-bar {
+  margin-bottom: 20px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+// 页面容器
+.page-container {
+  padding: 20px;
+}
+
+// 卡片容器
+.card-container {
+  background: #fff;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
